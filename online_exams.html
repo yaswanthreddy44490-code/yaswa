@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Exams - Joy University ERP</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header>
+        <h1>Joy University ERP</h1>
+        <div style="display: flex; gap: 10px;">
+            <a href="/api/logout">Logout</a>
+        </div>
+    </header>
+    <nav class="erp-subnav">
+        <a href="/dashboard">Attendance</a>
+        <a href="/admissions">Admissions</a>
+        <a href="/academic_planning">Academic Planning</a>
+        <a href="/online_exams" class="active">Online Exam</a>
+        <a href="/assignments">Assignments</a>
+        <a href="/result_analysis">Result Analysis</a>
+        <a href="/leaderboard">Leaderboard</a>
+        <a href="/fee_management">Fee Management</a>
+    </nav>
+    <div class="container">
+        <section class="card">
+            <h2>Online Exam Portal</h2>
+            <p>Welcome to the Joy University Online Exam Portal. Here you can find details regarding upcoming assessments, system requirements, and proctoring guidelines.</p>
+        </section>
+        <section class="card">
+            <h2>Upcoming Examinations</h2>
+            <ul>
+                <li style="margin-bottom: 10px;"><strong>CS301 - Database Management Systems (Midterm):</strong> October 20, 2026 - 10:00 AM</li>
+                <li style="margin-bottom: 10px;"><strong>CS302 - Advanced Java Programming (Midterm):</strong> October 22, 2026 - 02:00 PM</li>
+                <li style="margin-bottom: 10px;"><strong>CS303 - Computer Networks (Practice Test):</strong> Available Now</li>
+            </ul>
+        </section>
+        <section class="card">
+            <h2>System Requirements & Guidelines</h2>
+            <ul>
+                <li style="margin-bottom: 10px;"><strong>Browser:</strong> Latest version of Google Chrome or Mozilla Firefox.</li>
+                <li style="margin-bottom: 10px;"><strong>Proctoring:</strong> Ensure your webcam and microphone are working. Joy Secure Browser extension is required.</li>
+                <li style="margin-bottom: 10px;"><strong>Environment:</strong> Take your exam in a quiet, well-lit room. No secondary screens are permitted.</li>
+                <li style="margin-bottom: 10px;"><strong>Support:</strong> In case of technical issues, contact <i>support@joyuniversity.edu</i> immediately.</li>
+            </ul>
+        </section>
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+</html>

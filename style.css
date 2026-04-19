@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+body { font-family: 'Inter', sans-serif; background-color: #f8fafc; color: #334155; margin: 0; padding: 0; }
+header { background-color: #ffffff; color: #0f172a; padding: 16px 32px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 1px 3px rgba(0,0,0,0.1); border-bottom: 1px solid #e2e8f0; }
+header h1 { margin: 0; font-size: 1.5rem; font-weight: 600; color: #1e293b; }
+header a { color: #ef4444; text-decoration: none; font-weight: 500; padding: 8px 16px; border: 1px solid #ef4444; border-radius: 6px; transition: all 0.2s; }
+header a:hover { background-color: #fef2f2; }
+.container { padding: 30px 20px; max-width: 1100px; margin: auto; }
+.login-container { max-width: 400px; margin: 80px auto; background: white; padding: 32px; border-radius: 12px; box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -2px rgba(0,0,0,0.05); border: 1px solid #e2e8f0; }
+.login-container h2 { margin-top: 0; color: #0f172a; text-align: center; }
+.card { background: white; padding: 24px; margin-bottom: 24px; border-radius: 12px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -1px rgba(0,0,0,0.06); border: 1px solid #e2e8f0; }
+.card h2 { margin-top: 0; font-size: 1.25rem; color: #0f172a; border-bottom: 2px solid #f1f5f9; padding-bottom: 10px; margin-bottom: 20px; }
+input, select, button { font-family: 'Inter', sans-serif; padding: 12px 16px; margin: 6px 0; width: 100%; box-sizing: border-box; border-radius: 6px; border: 1px solid #cbd5e1; outline: none; transition: all 0.2s; font-size: 0.95rem; }
+input:focus, select:focus { border-color: #3b82f6; box-shadow: 0 0 0 3px rgba(59,130,246,0.2); }
+button { background-color: #3b82f6; color: white; border: none; cursor: pointer; font-weight: 500; }
+button:hover { background-color: #2563eb; transform: translateY(-1px); }
+table { width: 100%; border-collapse: separate; border-spacing: 0; margin-top: 15px; border-radius: 8px; overflow: hidden; border: 1px solid #e2e8f0; }
+th, td { border-bottom: 1px solid #e2e8f0; padding: 14px 16px; text-align: left; }
+th { background-color: #f8fafc; color: #475569; font-weight: 600; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; }
+tr:last-child td { border-bottom: none; }
+tr:hover td { background-color: #f8fafc; }
+.error { color: #ef4444; font-size: 0.9em; margin-top: 8px; }
+.btn-group { display: flex; gap: 8px; }
+.btn-group button { flex: 1; margin: 0; padding: 8px; font-size: 0.85rem; border-radius: 6px; }
+.present-btn { background-color: #10b981; }
+.present-btn:hover { background-color: #059669; }
+.absent-btn { background-color: #ef4444; }
+.absent-btn:hover { background-color: #dc2626; }
+.delete-btn { background-color: #64748b; }
+.delete-btn:hover { background-color: #475569; }
+.status-present { color: #10b981; font-weight: 600; }
+.status-absent { color: #ef4444; font-weight: 600; }
+.hidden { display: none !important; }
+.summary-cards { display: flex; gap: 20px; margin-top: 15px; }
+.stat-card { flex: 1; background: linear-gradient(135deg, #ffffff 0%, #f1f5f9 100%); padding: 20px; border-radius: 12px; text-align: center; border: 1px solid #e2e8f0; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+.stat-card h3 { margin: 0 0 10px 0; color: #64748b; font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.05em; border: none; padding: 0; }
+.stat-card p { margin: 0; font-size: 32px; font-weight: 700; color: #0f172a; }
+input[type="checkbox"] { width: auto; margin-right: 8px; cursor: pointer; }
+.show-pass-container { display: flex; align-items: center; margin: 8px 0 16px 0; font-size: 0.9em; color: #64748b; }
+.filter-group { display: flex; gap: 12px; margin-bottom: 20px; align-items: center; }
+.filter-group input, .filter-group select, .filter-group button { margin: 0; flex: 1; }
+.filter-group button#exportCsvBtn, .filter-group button#exportReportCsvBtn { background-color: #10b981; }
+.filter-group button#exportCsvBtn:hover, .filter-group button#exportReportCsvBtn:hover { background-color: #059669; }
+
+.modal { position: fixed; z-index: 1000; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(15, 23, 42, 0.6); display: flex; align-items: center; justify-content: center; backdrop-filter: blur(2px); }
+.modal-content { background-color: #fff; padding: 30px; border-radius: 12px; max-width: 500px; width: 90%; position: relative; box-shadow: 0 20px 25px -5px rgba(0,0,0,0.1); }
+.modal-content h2 { margin-top: 0; color: #0f172a; border-bottom: 2px solid #f1f5f9; padding-bottom: 10px; }
+.modal-content ol { line-height: 1.6; color: #475569; padding-left: 20px; margin-bottom: 0; }
+.modal-content li { margin-bottom: 12px; }
+.close-btn { position: absolute; top: 15px; right: 20px; font-size: 28px; font-weight: bold; color: #94a3b8; cursor: pointer; transition: 0.2s; }
+.close-btn:hover { color: #0f172a; }
+
+/* ERP Portal Custom Styles */
+.erp-body { background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); display: flex; align-items: center; justify-content: center; min-height: 100vh; padding: 20px; }
+.erp-wrapper { display: flex; max-width: 950px; width: 100%; background: #ffffff; border-radius: 16px; overflow: hidden; box-shadow: 0 25px 50px -12px rgba(0,0,0,0.5); }
+.erp-branding { flex: 1.2; background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%); color: white; padding: 50px 40px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
+.erp-branding h1 { font-size: 2.2rem; margin-bottom: 15px; font-weight: 700; line-height: 1.2; }
+.erp-branding p { font-size: 1.1rem; opacity: 0.9; margin: 0; line-height: 1.5; }
+.erp-wrapper .login-container { flex: 1; margin: 0; box-shadow: none; border: none; border-radius: 0; padding: 50px 40px; display: flex; flex-direction: column; justify-content: center; }
+.captcha-group { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; }
+.captcha-text { background: #f8fafc; padding: 10px 15px; border-radius: 6px; font-weight: 700; letter-spacing: 2px; color: #334155; user-select: none; border: 1px dashed #94a3b8; font-size: 1.1rem; min-width: 85px; text-align: center; }
+.refresh-btn { background: #e2e8f0; color: #475569; padding: 10px; width: auto; flex-shrink: 0; border-radius: 6px; font-size: 1.2rem; display: flex; align-items: center; justify-content: center; }
+.refresh-btn:hover { background: #cbd5e1; color: #0f172a; transform: none; }
+@media (max-width: 768px) { .erp-wrapper { flex-direction: column; } .erp-wrapper .login-container { padding: 40px 20px; } .erp-branding { padding: 40px 20px; } }
+
+/* Home Page Styles */
+.home-body { background: #f8fafc; margin: 0; padding: 0; font-family: 'Inter', sans-serif; }
+.home-header { background: #1e293b; color: white; padding: 20px 40px; display: flex; justify-content: space-between; align-items: center; }
+.home-header h1 { margin: 0; font-size: 1.8rem; letter-spacing: 1px; }
+.home-nav a { color: white; text-decoration: none; margin-left: 20px; font-weight: 500; transition: 0.2s; }
+.home-nav a:hover { color: #3b82f6; }
+.home-hero { background: linear-gradient(rgba(15,23,42,0.85), rgba(15,23,42,0.85)), url('https://images.unsplash.com/photo-1541339907198-e08756dedf3f?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80') center/cover; height: calc(100vh - 75px); display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; color: white; padding: 0 20px; }
+.home-hero h2 { font-size: 3.5rem; margin-bottom: 20px; font-weight: 700; }
+.home-hero p { font-size: 1.2rem; max-width: 600px; margin-bottom: 30px; line-height: 1.6; opacity: 0.9; }
+.home-hero .btn { background: #3b82f6; color: white; padding: 15px 30px; text-decoration: none; border-radius: 8px; font-size: 1.1rem; font-weight: 600; transition: 0.3s; display: inline-block; }
+.home-hero .btn:hover { background: #2563eb; transform: translateY(-2px); }
+
+/* ERP Modules Grid (Home Page) */
+.erp-modules { padding: 60px 20px; max-width: 1200px; margin: auto; text-align: center; }
+.erp-modules h2 { font-size: 2.2rem; color: #0f172a; margin-bottom: 10px; }
+.erp-modules > p { color: #64748b; margin-bottom: 40px; font-size: 1.1rem; }
+.module-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; }
+.module-card { background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); border: 1px solid #e2e8f0; text-align: left; transition: transform 0.2s; cursor: default; }
+.module-card:hover { transform: translateY(-5px); box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1); border-color: #3b82f6; }
+.module-card h3 { margin-top: 0; color: #1e293b; font-size: 1.3rem; margin-bottom: 15px; }
+.module-card p { margin: 0; color: #475569; line-height: 1.6; }
+
+/* Dashboard Sub-navigation */
+.erp-subnav { background-color: #1e293b; padding: 12px 32px; display: flex; gap: 10px; overflow-x: auto; box-shadow: inset 0 2px 4px 0 rgba(0,0,0,0.06); }
+.erp-subnav a { color: #94a3b8; text-decoration: none; font-size: 0.95rem; font-weight: 500; padding: 8px 16px; border-radius: 6px; transition: all 0.2s; white-space: nowrap; }
+.erp-subnav a:hover { color: white; background-color: rgba(255,255,255,0.1); }
+.erp-subnav a.active { background-color: #3b82f6; color: white; }

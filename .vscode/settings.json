@@ -1,0 +1,17 @@
+{
+    "sqltools.connections": [
+        {
+            "connectionMethod": "DSN",
+            "odbcOptions": {
+                "dbms": "Auto-detect",
+                "showTblRecords": "DBMS"
+            },
+            "previewLimit": 50,
+            "driver": "SQLTools ODBC Driver",
+            "name": "yawanth",
+            "password": "1234",
+            "username": "chinna",
+            "dsnString": "chinna"
+        }
+    ]
+}

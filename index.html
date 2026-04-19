@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>University ERP Login</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="erp-body">
+    <div class="erp-wrapper">
+        <div class="erp-branding">
+            <h1>Joy University ERP</h1>
+            <p>Secure Access Portal for Students & Faculty</p>
+        </div>
+        <div class="login-container" id="loginContainer">
+            <h2>System Login</h2>
+        <form id="loginForm">
+            <input type="text" id="username" placeholder="Username" required>
+            <input type="password" id="password" placeholder="Password" required>
+            <div class="show-pass-container">
+                <input type="checkbox" id="showLoginPass">
+                <label for="showLoginPass">Show Password</label>
+            </div>
+            <div class="captcha-group">
+                <span id="loginCaptchaText" class="captcha-text">...</span>
+                <button type="button" id="refreshLoginCaptcha" class="refresh-btn" title="Refresh CAPTCHA">↻</button>
+                <input type="text" id="loginCaptchaInput" placeholder="Enter CAPTCHA answer" required>
+            </div>
+            <button type="submit">Login</button>
+            <p id="error-msg" class="error"></p>
+        </form>
+        <p style="text-align: center; margin-top: 15px;">Don't have an account? <a href="#" id="showSignup">Sign up</a></p>
+        <p style="text-align: center; margin-top: 15px;"><a href="/">&larr; Back to Home</a></p>
+    </div>
+
+    <div class="login-container hidden" id="signupContainer">
+        <h2>Account Registration</h2>
+        <form id="signupForm">
+            <input type="text" id="reg-username" placeholder="New Username" required>
+            <input type="password" id="reg-password" placeholder="New Password" required>
+            <div class="show-pass-container">
+                <input type="checkbox" id="showSignupPass">
+                <label for="showSignupPass">Show Password</label>
+            </div>
+            <div class="captcha-group">
+                <span id="signupCaptchaText" class="captcha-text">...</span>
+                <button type="button" id="refreshSignupCaptcha" class="refresh-btn" title="Refresh CAPTCHA">↻</button>
+                <input type="text" id="signupCaptchaInput" placeholder="Enter CAPTCHA answer" required>
+            </div>
+            <button type="submit">Sign Up</button>
+            <p id="reg-error-msg" class="error"></p>
+        </form>
+        <p style="text-align: center; margin-top: 15px;">Already have an account? <a href="#" id="showLogin">Login</a></p>
+        <p style="text-align: center; margin-top: 15px;"><a href="/">&larr; Back to Home</a></p>
+    </div>
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+</html>

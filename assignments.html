@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Assignments - Joy University ERP</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header>
+        <h1>Joy University ERP</h1>
+        <div style="display: flex; gap: 10px;">
+            <a href="/api/logout">Logout</a>
+        </div>
+    </header>
+    <nav class="erp-subnav">
+        <a href="/dashboard">Attendance</a>
+        <a href="/admissions">Admissions</a>
+        <a href="/academic_planning">Academic Planning</a>
+        <a href="/online_exams">Online Exam</a>
+        <a href="/assignments" class="active">Assignments</a>
+        <a href="/result_analysis">Result Analysis</a>
+        <a href="/leaderboard">Leaderboard</a>
+        <a href="/fee_management">Fee Management</a>
+    </nav>
+    <div class="container">
+        <section class="card">
+            <h2>Assignments Portal</h2>
+            <p>Manage, distribute, and grade student assignments. Ensure all submissions are verified through our plagiarism detection system.</p>
+        </section>
+        <section class="card">
+            <h2>Pending Assignments</h2>
+            <ul>
+                <li style="margin-bottom: 10px;"><strong>CS301 - Database Design Document:</strong> Due October 25, 2026 - <span style="color: #ef4444; font-weight: bold;">Pending</span></li>
+                <li style="margin-bottom: 10px;"><strong>CS302 - GUI Application Build:</strong> Due October 28, 2026 - <span style="color: #ef4444; font-weight: bold;">Pending</span></li>
+                <li style="margin-bottom: 10px;"><strong>CS303 - Network Topology Map:</strong> Due November 2, 2026 - <span style="color: #ef4444; font-weight: bold;">Pending</span></li>
+            </ul>
+        </section>
+        <section class="card">
+            <h2>Recently Graded</h2>
+            <ul>
+                <li style="margin-bottom: 10px;"><strong>CS301 - SQL Query Optimization Lab:</strong> Graded: <span style="color: #10b981; font-weight: bold;">95/100</span></li>
+                <li style="margin-bottom: 10px;"><strong>CS302 - Object-Oriented Principles Essay:</strong> Graded: <span style="color: #10b981; font-weight: bold;">88/100</span></li>
+                <li style="margin-bottom: 10px;"><strong>CS303 - Packet Tracer Simulation:</strong> Graded: <span style="color: #10b981; font-weight: bold;">92/100</span></li>
+            </ul>
+        </section>
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+</html>

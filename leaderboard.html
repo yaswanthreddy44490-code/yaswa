@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Leaderboard - Joy University ERP</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header>
+        <h1>Joy University ERP</h1>
+        <div style="display: flex; gap: 10px;">
+            <a href="/api/logout">Logout</a>
+        </div>
+    </header>
+    <nav class="erp-subnav">
+        <a href="/dashboard">Attendance</a>
+        <a href="/admissions">Admissions</a>
+        <a href="/academic_planning">Academic Planning</a>
+        <a href="/online_exams">Online Exam</a>
+        <a href="/assignments">Assignments</a>
+        <a href="/result_analysis">Result Analysis</a>
+        <a href="/leaderboard" class="active">Leaderboard</a>
+        <a href="/fee_management">Fee Management</a>
+    </nav>
+    <div class="container">
+        <section class="card">
+            <h2>Academic Leaderboard</h2>
+            <p>Recognizing top-performing students across the institution based on their cumulative GPA and recent assessment scores.</p>
+        </section>
+        <section class="card">
+            <h2>Top Performers: School of Engineering</h2>
+            <table>
+                <thead><tr><th>Rank</th><th>Roll Number</th><th>Student Name</th><th>Total Points</th><th>Badges</th></tr></thead>
+                <tbody>
+                    <tr><td><strong style="color: #fbbf24; font-size: 1.2rem;">#1</strong></td><td>2024BTAM315</td><td>Peter Parker</td><td>4,850</td><td>🏆 🌟</td></tr>
+                    <tr><td><strong style="color: #94a3b8; font-size: 1.2rem;">#2</strong></td><td>2024BTAM319</td><td>Tony Stark</td><td>4,790</td><td>🥈 💡</td></tr>
+                    <tr><td><strong style="color: #b45309; font-size: 1.2rem;">#3</strong></td><td>2024BTAM304</td><td>Evan Wright</td><td>4,620</td><td>🥉</td></tr>
+                    <tr><td>#4</td><td>2024BTAM310</td><td>Kevin Hart</td><td>4,500</td><td>⭐</td></tr>
+                    <tr><td>#5</td><td>2024BTAM309</td><td>Julia Roberts</td><td>4,480</td><td>⭐</td></tr>
+                    <tr><td>#6</td><td>2024BTAM301</td><td>Bob Johnson</td><td>4,390</td><td></td></tr>
+                    <tr><td>#7</td><td>2024BTAM317</td><td>Rachel Green</td><td>4,350</td><td></td></tr>
+                </tbody>
+            </table>
+        </section>
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+</html>

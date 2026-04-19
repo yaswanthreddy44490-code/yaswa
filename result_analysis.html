@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Result Analysis - Joy University ERP</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header>
+        <h1>Joy University ERP</h1>
+        <div style="display: flex; gap: 10px;">
+            <a href="/api/logout">Logout</a>
+        </div>
+    </header>
+    <nav class="erp-subnav">
+        <a href="/dashboard">Attendance</a>
+        <a href="/admissions">Admissions</a>
+        <a href="/academic_planning">Academic Planning</a>
+        <a href="/online_exams">Online Exam</a>
+        <a href="/assignments">Assignments</a>
+        <a href="/result_analysis" class="active">Result Analysis</a>
+        <a href="/leaderboard">Leaderboard</a>
+        <a href="/fee_management">Fee Management</a>
+    </nav>
+    <div class="container">
+        <section class="card">
+            <h2>Academic Result Analysis</h2>
+            <p>Generate comprehensive performance reports, view grade distributions, and analyze class averages across semesters.</p>
+        </section>
+        <section class="card">
+            <h2>Term Overview: Fall 2025</h2>
+            <div class="summary-cards">
+                <div class="stat-card"><h3>Overall Cohort GPA</h3><p>3.65</p></div>
+                <div class="stat-card"><h3>Highest Score</h3><p>98.5%</p></div>
+                <div class="stat-card"><h3>Pass Rate</h3><p>94%</p></div>
+            </div>
+        </section>
+        <section class="card">
+            <h2>Department Performance (Computer Science)</h2>
+            <table>
+                <thead><tr><th>Subject Code</th><th>Subject Name</th><th>Class Average</th><th>Top Grade</th></tr></thead>
+                <tbody>
+                    <tr><td>CS301</td><td>Database Management Systems</td><td>84.2%</td><td>98%</td></tr>
+                    <tr><td>CS302</td><td>Advanced Java Programming</td><td>81.5%</td><td>96%</td></tr>
+                    <tr><td>CS303</td><td>Computer Networks</td><td>86.8%</td><td>99%</td></tr>
+                    <tr><td>CS304</td><td>Operating Systems</td><td>79.4%</td><td>95%</td></tr>
+                </tbody>
+            </table>
+        </section>
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+</html>

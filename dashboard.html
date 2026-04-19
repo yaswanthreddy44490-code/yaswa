@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Attendance Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header>
+        <h1>College Attendance System</h1>
+        <div style="display: flex; gap: 10px;">
+            <a href="#" id="openHelp" style="color: #3b82f6; border-color: #cbd5e1; background-color: #f8fafc;">How to Use</a>
+            <a href="/api/logout">Logout</a>
+        </div>
+    </header>
+    <nav class="erp-subnav">
+        <a href="/dashboard" class="active">Attendance</a>
+        <a href="/admissions">Admissions</a>
+        <a href="/academic_planning">Academic Planning</a>
+        <a href="/online_exams">Online Exam</a>
+        <a href="/assignments">Assignments</a>
+        <a href="/result_analysis">Result Analysis</a>
+        <a href="/leaderboard">Leaderboard</a>
+        <a href="/fee_management">Fee Management</a>
+    </nav>
+    <div class="container">
+        <section class="card">
+            <h2>Register Student</h2>
+            <form id="studentForm">
+                <input type="text" id="studentRoll" placeholder="Roll Number" required>
+                <input type="text" id="studentName" placeholder="Student Name" required>
+                <input type="text" id="studentSubject" placeholder="Subject" required>
+                <input type="email" id="studentEmail" placeholder="Email Address" required>
+                <button type="submit">Add Student</button>
+            </form>
+        </section>
+        <section class="card">
+            <h2>Today's Summary</h2>
+            <div class="summary-cards">
+                <div class="stat-card"><h3>Total Students</h3><p id="totalStudents">0</p></div>
+                <div class="stat-card"><h3>Present</h3><p id="totalPresent">0</p></div>
+                <div class="stat-card"><h3>Absent</h3><p id="totalAbsent">0</p></div>
+            </div>
+            <div style="position: relative; height: 250px; width: 100%; max-width: 300px; margin: 25px auto 0;">
+                <canvas id="dailyChart"></canvas>
+            </div>
+        </section>
+        <section class="card">
+            <h2>Attendance Dashboard</h2>
+            <div class="filter-group">
+                <input type="text" id="searchInput" placeholder="Search by name, roll no...">
+                <input type="date" id="attendanceDate" required>
+                <select id="subjectFilter">
+                    <option value="All">All Subjects</option>
+                </select>
+                <button id="loadRecordsBtn">Load Records</button>
+                <button id="exportCsvBtn">Export to CSV</button>
+            </div>
+            <table id="attendanceTable">
+                <thead>
+                    <tr>
+                        <th>Roll No.</th>
+                        <th>Name</th>
+                        <th>Subject</th>
+                        <th>Email</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                        <th>Overall %</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </section>
+        <section class="card">
+            <h2>Overall Attendance Report</h2>
+            <div class="filter-group">
+                <input type="text" id="reportSearchInput" placeholder="Search by name, roll no...">
+                <select id="reportSubjectFilter">
+                    <option value="All">All Subjects</option>
+                </select>
+                <button id="loadReportBtn">Load Report</button>
+                <button id="exportReportCsvBtn">Export Report CSV</button>
+            </div>
+            <div style="position: relative; height: 300px; width: 100%; margin: 25px auto;">
+                <canvas id="overallChart"></canvas>
+            </div>
+            <table id="overallReportTable">
+                <thead>
+                    <tr>
+                        <th>Roll No.</th>
+                        <th>Name</th>
+                        <th>Subject</th>
+                        <th>Email</th>
+                        <th>Total Classes</th>
+                        <th>Total Present</th>
+                        <th>Total Absent</th>
+                        <th>Overall %</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </section>
+    </div>
+
+    <!-- Step-by-Step Help Modal -->
+    <div id="helpModal" class="modal hidden">
+        <div class="modal-content">
+            <span id="closeHelp" class="close-btn">&times;</span>
+            <h2>Step-by-Step Guide</h2>
+            <ol>
+                <li><strong>Register Students:</strong> Use the form at the top to add new students. They will instantly appear in the database.</li>
+                <li><strong>Select Criteria:</strong> Pick a Date and a Subject from the dropdown menu to filter your classroom.</li>
+                <li><strong>Mark Attendance:</strong> Click the green <b>Present</b> or red <b>Absent</b> buttons to record attendance.</li>
+                <li><strong>Review Analytics:</strong> Watch the "Today's Summary" numbers and the Doughnut Chart update automatically as you click.</li>
+                <li><strong>Overall Report:</strong> Scroll down to view cumulative attendance records, total percentages, and the Average Attendance Bar Chart.</li>
+                <li><strong>Export Data:</strong> Click "Export to CSV" in either section to download an Excel-compatible spreadsheet of your records.</li>
+            </ol>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

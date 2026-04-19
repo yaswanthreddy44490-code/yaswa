@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Academic Planning - Joy University ERP</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header>
+        <h1>Joy University ERP</h1>
+        <div style="display: flex; gap: 10px;">
+            <a href="/api/logout">Logout</a>
+        </div>
+    </header>
+    <nav class="erp-subnav">
+        <a href="/dashboard">Attendance</a>
+        <a href="/admissions">Admissions</a>
+        <a href="/academic_planning" class="active">Academic Planning</a>
+        <a href="/online_exams">Online Exam</a>
+        <a href="/assignments">Assignments</a>
+        <a href="/result_analysis">Result Analysis</a>
+        <a href="/leaderboard">Leaderboard</a>
+        <a href="/fee_management">Fee Management</a>
+    </nav>
+    <div class="container">
+        <section class="card">
+            <h2>Academic Calendar Overview</h2>
+            <p>Welcome to the Academic Planning module. Here you can view the academic calendar, term dates, and planning schedules for the university.</p>
+        </section>
+        <section class="card">
+            <h2>Fall 2026 Semester</h2>
+            <ul>
+                <li style="margin-bottom: 10px;"><strong>Classes Begin:</strong> September 7, 2026</li>
+                <li style="margin-bottom: 10px;"><strong>Midterm Examinations:</strong> October 20 - October 25, 2026</li>
+                <li style="margin-bottom: 10px;"><strong>Thanksgiving Break:</strong> November 26 - November 29, 2026</li>
+                <li style="margin-bottom: 10px;"><strong>Final Examinations:</strong> December 14 - December 18, 2026</li>
+            </ul>
+        </section>
+        <section class="card">
+            <h2>Spring 2027 Semester</h2>
+            <ul>
+                <li style="margin-bottom: 10px;"><strong>Classes Begin:</strong> January 11, 2027</li>
+                <li style="margin-bottom: 10px;"><strong>Spring Break:</strong> March 8 - March 14, 2027</li>
+                <li style="margin-bottom: 10px;"><strong>Final Examinations:</strong> May 3 - May 7, 2027</li>
+                <li style="margin-bottom: 10px;"><strong>Commencement:</strong> May 15, 2027</li>
+            </ul>
+        </section>
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+</html>
